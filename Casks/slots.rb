@@ -1,6 +1,6 @@
 cask "slots" do
-  version "0.1.0"
-  sha256 "b2dd0380137e2bafa0f286dbd7583958bb40d0a81be3fe89cd41e7c59dddd712"
+  version "0.1.1"
+  sha256 "427ec21619db18d094d9ce773b0b6baae65b9e95fa801f0a8d0546349bea9984"
 
   url "https://github.com/vieitesss/slots/releases/download/v#{version}/Slots-#{version}.zip"
   name "Slots"
